@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f5f3ee; color: #222222; }
+header { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: space-between; padding: 15px 25px; background-color: #5a3825; color: white; }
+nav a { color: white; text-decoration: none; margin-left: 15px; }
+nav a:hover { color: #ffd27f; }
+.banner { text-align: center; padding: 60px 20px; background-color: #ead9c6; }
+.btn { display: inline-block; padding: 10px 20px; border: none; border-radius: 5px; background-color: #5a3825; color: white; text-decoration: none; cursor: pointer; }
+section { max-width: 850px; margin: 0 auto; padding: 20px; }
+.books { display: flex; flex-wrap: wrap; gap: 15px; }
+.book { width: 250px; padding: 10px 15px 20px; background-color: white; border-left: 6px solid #5a3825; }
+.book:hover { box-shadow: 0 4px 10px #bbbbbb; }
+.good { color: green; font-weight: bold; }
+.low { color: red; font-weight: bold; }
+form { display: flex; flex-direction: column; gap: 10px; max-width: 350px; }
+input { padding: 10px; }
+footer { text-align: center; padding: 10px; background-color: #5a3825; color: white; }
