@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #f2f4f8; }
+.wrap { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+.card { width: 200px; padding: 20px; background: white; border-radius: 10px; transition: transform 0.3s; }
+.card:hover { transform: translateY(-8px); }
+.best { border: 3px solid #e67e22; }
+button { padding: 8px 25px; border: none; background: #283c78; color: white; }
