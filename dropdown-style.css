@@ -1,0 +1,3 @@
+.drop { display: inline-block; margin: 40px; font-family: Arial; }
+ul { display: none; list-style: none; margin: 0; padding: 10px; background: #eee; }
+.drop:hover ul { display: block; }
