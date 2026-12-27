@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 20px; }
+.grid div { height: 150px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; border-radius: 8px; transition: transform 0.3s; }
+.grid div:hover { transform: scale(1.05); }
+.a { background: #c0392b; } .b { background: #d35400; } .c { background: #2980b9; }
+.d { background: #16a085; } .e { background: #27ae60; } .f { background: #8e44ad; }
