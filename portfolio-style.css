@@ -1,0 +1,6 @@
+body { margin: 0; display: flex; font-family: Arial, sans-serif; }
+aside { position: sticky; top: 0; width: 180px; height: 100vh; padding: 20px; background: #264653; color: white; }
+aside a { display: block; margin: 14px 0; color: white; text-decoration: none; }
+aside a:hover { color: #e9c46a; }
+main { flex: 1; padding: 20px 40px; }
+section { min-height: 300px; border-bottom: 1px solid #ddd; }
