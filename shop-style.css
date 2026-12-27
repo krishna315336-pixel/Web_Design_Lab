@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; text-align: center; background: #f4f4f4; }
+header { padding: 25px; background: #1d3557; color: white; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 30px; }
+.item { padding: 20px; background: white; border-radius: 10px; box-shadow: 0 3px 8px #ccc; }
+.item span { padding: 3px 10px; background: #e63946; color: white; border-radius: 10px; font-size: 12px; }
+button { padding: 9px 20px; border: none; background: #1d3557; color: white; cursor: pointer; }
+button:hover { background: #e63946; }
