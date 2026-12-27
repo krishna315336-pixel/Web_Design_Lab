@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Verdana, sans-serif; text-align: center; background: #f1f7f9; }
+.hero { padding: 80px 20px; background: linear-gradient(135deg, #0f6e8c, #35b6a5); color: white; }
+.places { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.place { width: 220px; padding-bottom: 15px; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 10px #ccc; }
+.place:hover { box-shadow: 0 8px 20px #999; }
+.top { padding: 45px 0; font-size: 24px; color: white; }
+.agra { background: #c0392b; }
+.jaipur { background: #d6648a; }
+.goa { background: #e67e22; }
+.manali { background: #2874a6; }
+details { max-width: 500px; margin: 10px auto; padding: 12px; background: white; }
+footer { margin-top: 30px; padding: 15px; background: #0f6e8c; color: white; }
