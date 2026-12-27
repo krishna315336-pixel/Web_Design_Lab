@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; text-align: center; background: #f0f8f8; }
+header { padding: 40px; background: #0b7a75; color: white; }
+.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+.card { width: 200px; padding: 15px; background: white; border-top: 5px solid #0b7a75; border-radius: 8px; }
+form { display: flex; flex-direction: column; gap: 10px; max-width: 300px; margin: 0 auto 30px; }
+input, select, button { padding: 10px; }
+button { background: #0b7a75; color: white; border: none; }
